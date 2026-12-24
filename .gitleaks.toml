@@ -20,7 +20,8 @@ paths = [
     '''README\.md''',
     '''mvnw''',
     '''docker-compose\.yml''',
-    '''k8s/db\.yml'''
+    '''k8s/db\.yml''',
+    '''zeecre'''
 ]
 
 
